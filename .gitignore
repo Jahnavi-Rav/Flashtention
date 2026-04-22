@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# editor files
+.vscode/
+.idea/
+
+# operating system
+.DS_Store
+Thumbs.db
+
+# build artifacts
+dist/
+build/
+*.egg-info/
